@@ -1,0 +1,12 @@
+# macOS metadata
+.DS_Store
+
+# Local tooling and dev-only notes (not part of the published site)
+.claude/
+.superpowers/
+docs/superpowers/
+DESIGN-apple.md
+tests/
+
+# CV source; only the compiled PDF is published
+*.tex
