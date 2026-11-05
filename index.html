@@ -460,7 +460,25 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
         </div>
     </article>
 
-    <!-- Item 7: Peptide therapeutics review (Science Bulletin, submitted 2026) -->
+    <!-- Item 7: Brain-targeted nanoparticle review (2022) — folded behind "Read more" -->
+</div>
+
+<style>
+    /* "Read more" reveal for the older brain-targeted nanoparticle review
+       (no teaser figure), kept behind a button so Recent Work stays focused
+       on recent work. Reuses the .button pill + spring chev idiom. */
+    .rw-more-wrap { text-align: center; margin: 28px 0 8px; }
+    .rw-more-toggle { display: inline-flex; align-items: center; gap: 8px; }
+    .rw-more-toggle .chev { display: inline-block; transition: transform 200ms var(--ease-spring, ease); }
+    .rw-more-toggle[aria-expanded="true"] .chev { transform: rotate(90deg); }
+</style>
+<div class="rw-more-wrap">
+    <button class="button rw-more-toggle" id="rw-more-btn" type="button" aria-expanded="false" aria-controls="rw-more-list">
+        <span class="rw-more-label">Read more</span><span class="chev" aria-hidden="true">▸</span>
+    </button>
+</div>
+<div class="recent-work-list" id="rw-more-list" hidden>
+    <!-- Peptide therapeutics review (Science Bulletin, submitted 2026) — folded behind "Read more" -->
     <article class="glass-card rw-card" data-tilt data-spotlight>
         <div class="rw-thumb" style="background: linear-gradient(135deg, var(--mint), var(--mint-bright));">
             <span style="color:#fff; font: 700 40px/1 var(--font-display); letter-spacing:0.02em;">PT</span>
@@ -479,25 +497,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             <p><strong>Why it matters.</strong> Gives practitioners a map from computational design choices to downstream experimental validation.</p>
         </div>
     </article>
-
-    <!-- Item 8: Brain-targeted nanoparticle review (2022) — folded behind "Read more" -->
-</div>
-
-<style>
-    /* "Read more" reveal for the older brain-targeted nanoparticle review
-       (no teaser figure), kept behind a button so Recent Work stays focused
-       on recent work. Reuses the .button pill + spring chev idiom. */
-    .rw-more-wrap { text-align: center; margin: 28px 0 8px; }
-    .rw-more-toggle { display: inline-flex; align-items: center; gap: 8px; }
-    .rw-more-toggle .chev { display: inline-block; transition: transform 200ms var(--ease-spring, ease); }
-    .rw-more-toggle[aria-expanded="true"] .chev { transform: rotate(90deg); }
-</style>
-<div class="rw-more-wrap">
-    <button class="button rw-more-toggle" id="rw-more-btn" type="button" aria-expanded="false" aria-controls="rw-more-list">
-        <span class="rw-more-label">Read more</span><span class="chev" aria-hidden="true">▸</span>
-    </button>
-</div>
-<div class="recent-work-list" id="rw-more-list" hidden>
     <article class="glass-card rw-card" data-tilt data-spotlight data-href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=t_gDF-EAAAAJ&amp;citation_for_view=t_gDF-EAAAAJ:d1gkVwhDpl0C">
         <div class="rw-thumb" style="background: linear-gradient(135deg, var(--mint), var(--mint-bright));">
             <span style="color:#fff; font: 700 40px/1 var(--font-display); letter-spacing:0.02em;">BN</span>
