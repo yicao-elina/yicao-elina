@@ -266,6 +266,15 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
   <h2>Latest News</h2>
   <div class="news-strip">
     <div class="news-item">
+      <span class="news-date">Dec 2026</span>
+      <h4>Process-Specific Reliability of Machine-Learned Interatomic Potentials</h4>
+      <p>Published in Advanced Intelligent Systems. When does a foundation model help for a specific materials process?</p>
+      <div class="news-links">
+        <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70706" target="_blank" rel="noopener">Wiley →</a>
+        <a href="https://lnkd.in/p/giWdZQ7j" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="news-item">
       <span class="news-date">Oct 2026</span>
       <h4>Named an Amazon AI PhD Fellow (2026–2027)</h4>
       <p>Recognized at the AI2AI Festival (Oct 8) as part of the JHU + Amazon Initiative for Interactive AI.</p>
@@ -308,6 +317,37 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
 <h2>Recent Work</h2>
 
 <div class="recent-work-list">
+
+    <!-- Process-specific MLIP reliability (Advanced Intelligent Systems, 2026) -->
+    <article class="glass-card rw-card" data-tilt data-spotlight data-href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70706">
+        <div class="rw-thumb">
+            <img src="images/thumbs/migration-probe.png" alt="MigrationBench: process-specific reliability of machine-learned interatomic potentials" onerror="this.style.display='none'" />
+        </div>
+        <div class="rw-body">
+            <h3>When Does a Foundation Model Help? Process-Specific Reliability of Machine-Learned Interatomic Potentials</h3>
+            <p class="blog-meta">
+                <strong>Yi Cao</strong>, Peter Mastracco, Yile Wu, Victor Wu, Joshitha Pilla, Paulette Clancy*<br />
+                <em>Advanced Intelligent Systems</em> (2026), e70706 &middot; doi:10.1002/aisy.70706
+            </p>
+            <p>We compare specialist, zero-shot, and fine-tuned potentials for thermal configurations, dopant migration, and layer sliding in Cr-doped Sb₂Te₃.</p>
+            <div class="rw-links">
+                <a class="rw-link" href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70706" target="_blank" rel="noopener" title="Wiley journal article" aria-label="Read the Wiley journal article"><i class="fas fa-book"></i></a>
+                <a class="rw-link" href="https://github.com/yicao-elina/MigrationBench" target="_blank" rel="noopener" title="Code" aria-label="View code on GitHub"><i class="fab fa-github"></i></a>
+                <a class="rw-link" href="https://lnkd.in/p/giWdZQ7j" target="_blank" rel="noopener" title="LinkedIn Post" aria-label="LinkedIn post"><i class="fab fa-linkedin"></i></a>
+                <a class="rw-link" href="images/videos/migration_story.mp4" data-rw-video-open title="Video" aria-label="Watch video full screen"><i class="fas fa-play"></i></a>
+            </div>
+            <button class="row-header-toggle" type="button" aria-label="Toggle paper details" aria-expanded="false"><span class="chev">▸</span> Details</button>
+        </div>
+        <div class="spring-panel">
+            <figure class="rw-video">
+                <video src="images/videos/migration_story.mp4" poster="images/videos/migration_story-poster.jpg" muted loop playsinline preload="none" aria-label="Migration as a Probe story video"></video>
+                <figcaption><i class="fas fa-expand"></i> Click to watch full screen</figcaption>
+            </figure>
+            <p><strong>Abstract.</strong> Fine-tuning improves some force and migration-energy predictions, but does not guarantee stable dynamics or reliable energies under strong distortions. Comparing fixed structures, model-relaxed paths, and trajectories reveals different failure modes.</p>
+            <p><strong>Why it matters.</strong> Validate a potential for the physical process you want to simulate, not just on a static test set.</p>
+            <p><strong>Earlier version.</strong> <a href="https://openreview.net/forum?id=RnITjvwxke" target="_blank" rel="noopener">Migration as a Probe</a>, NeurIPS AI4Mat 2025 Spotlight.</p>
+        </div>
+    </article>
 
     <!-- Item 1: AAAI 2026 (DUAL-X) -->
     <article class="glass-card rw-card" data-tilt data-spotlight data-href="https://openreview.net/forum?id=K95Tt6fYud&amp;noteId=K95Tt6fYud">
@@ -383,36 +423,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
         <div class="spring-panel">
             <p><strong>Abstract.</strong> ARIA (Adaptive Reasoning with Interpreted Atoms) is a causal-aware framework for rescuing LLM reasoning in trustworthy materials discovery. It combines rigid knowledge-graph retrieval, a contextual-tower contextualization module, and a tiered fallback hierarchy (Direct Match → Analogical → Fallback) to keep LLM suggestions chemically grounded.</p>
             <p><strong>Why it matters.</strong> Born out of the 2025 LLM Hackathon Visionary Award, ARIA is the first framework to combine KG retrieval with causal-aware hierarchical reasoning for materials science.</p>
-        </div>
-    </article>
-
-    <!-- Item 4: Migration as a Probe (NeurIPS AI4Mat 2025) -->
-    <article class="glass-card rw-card" data-tilt data-spotlight data-href="https://openreview.net/forum?id=RnITjvwxke">
-        <div class="rw-thumb">
-            <img src="images/thumbs/migration-probe.png" alt="Migration as a Probe" onerror="this.style.display='none'" />
-        </div>
-        <div class="rw-body">
-            <h3>Migration as a Probe: A Generalizable Benchmark Framework for Specialist vs. Generalist Machine-Learned Force Fields</h3>
-            <p class="blog-meta">
-                <strong>Yi Cao</strong>, Paulette Clancy*<br />
-                NeurIPS Conference Workshop (AI4Mat), Spotlight Talk (2025)
-            </p>
-            <p>Benchmark that uses migration pathways as diagnostic probes to compare specialist vs. generalist MLFFs, revealing task-specific fine-tuning trade-offs.</p>
-            <div class="rw-links">
-                <a class="rw-link" href="https://openreview.net/forum?id=RnITjvwxke" target="_blank" rel="noopener" title="OpenReview" aria-label="Read on OpenReview"><i class="fas fa-book"></i></a>
-                <a class="rw-link" href="https://github.com/yicao-elina/MigrationBench" target="_blank" rel="noopener" title="Code" aria-label="View code on GitHub"><i class="fab fa-github"></i></a>
-                <a class="rw-link" href="https://www.linkedin.com/posts/yi-cao-1368ab292_neurips2025-ai4science-ai4mat-activity-7403636953461719040-FNeY" target="_blank" rel="noopener" title="LinkedIn Post" aria-label="LinkedIn post"><i class="fab fa-linkedin"></i></a>
-                <a class="rw-link" href="images/videos/migration_story.mp4" data-rw-video-open title="Video" aria-label="Watch video full screen"><i class="fas fa-play"></i></a>
-            </div>
-            <button class="row-header-toggle" type="button" aria-label="Toggle paper details" aria-expanded="false"><span class="chev">▸</span> Details</button>
-        </div>
-        <div class="spring-panel">
-            <figure class="rw-video">
-                <video src="images/videos/migration_story.mp4" poster="images/videos/migration_story-poster.jpg" muted loop playsinline preload="none" aria-label="Migration as a Probe story video"></video>
-                <figcaption><i class="fas fa-expand"></i> Click to watch full screen</figcaption>
-            </figure>
-            <p><strong>Abstract.</strong> We use migration pathways as diagnostic probes to benchmark specialist vs. generalist machine-learned force fields (MLFFs), exposing where task-specific fine-tuning helps or hurts generalization across chemistries.</p>
-            <p><strong>Why it matters.</strong> Spotlight talk &amp; travel grant at NeurIPS AI4Mat 2025; a physically meaningful, generalizable probe for MLFF generalization in materials science.</p>
         </div>
     </article>
 
@@ -497,7 +507,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             <p><strong>Why it matters.</strong> Gives practitioners a map from computational design choices to downstream experimental validation.</p>
         </div>
     </article>
-    <article class="glass-card rw-card" data-tilt data-spotlight data-href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=t_gDF-EAAAAJ&amp;citation_for_view=t_gDF-EAAAAJ:d1gkVwhDpl0C">
+    <article class="glass-card rw-card" data-tilt data-spotlight data-href="https://doi.org/10.16352/j.issn.1001-6325.2022.01.007">
         <div class="rw-thumb" style="background: linear-gradient(135deg, var(--mint), var(--mint-bright));">
             <span style="color:#fff; font: 700 40px/1 var(--font-display); letter-spacing:0.02em;">BN</span>
         </div>
@@ -509,7 +519,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             </p>
             <p>A review of strategies and recent advances in engineering nanoparticles for brain-targeted drug delivery.</p>
             <div class="rw-links">
-                <a class="rw-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=t_gDF-EAAAAJ&amp;citation_for_view=t_gDF-EAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener" title="Google Scholar" aria-label="View on Google Scholar"><i class="fas fa-book"></i></a>
+                <a class="rw-link" href="https://doi.org/10.16352/j.issn.1001-6325.2022.01.007" target="_blank" rel="noopener" title="Journal article" aria-label="Read the journal article"><i class="fas fa-book"></i></a>
             </div>
             <button class="row-header-toggle" type="button" aria-label="Toggle paper details" aria-expanded="false"><span class="chev">▸</span> Details</button>
         </div>
@@ -829,31 +839,13 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
                 <div class="t-place">UC Berkeley</div>
             </div>
         </div>
-    </div>
-</section>
 
-<!-- Early education highlights -->
-<section id="early-academic-journey">
-    <h2>Early Academic Journey</h2>
-    <div class="glass section-card">
-        <div class="row">
-            <div class="col-6 col-12-small">
-                <h4>Fudan University &middot; 2019&ndash;2023</h4>
-                <p>My undergraduate training in pharmaceutical sciences sparked an interest in linking molecular mechanisms with scientific discovery.</p>
-                <ul class="alt">
-                    <li><strong>First-author research:</strong> a 2022 review of brain-targeted nanoparticle drug delivery systems with Prof. Chen Jiang. <a href="https://doi.org/10.16352/j.issn.1001-6325.2022.01.007" target="_blank" rel="noopener">Publication</a></li>
-                    <li><strong>Graduation honors:</strong> Shanghai Outstanding Graduate and the Fudan School of Pharmacy Deji Scholarship (2023). <a href="https://spfdu.fudan.edu.cn/b5/0d/c28476a505101/page.htm" target="_blank" rel="noopener">Commencement report</a></li>
-                    <li><strong>Student representative:</strong> spoke at both the <a href="https://spfdu.fudan.edu.cn/d8/76/c28478a317558/page.htm" target="_blank" rel="noopener">2019 opening ceremony</a> and the <a href="https://spfdu.fudan.edu.cn/b5/0d/c28476a505101/page.htm" target="_blank" rel="noopener">2023 graduation ceremony</a> of the School of Pharmacy.</li>
-                </ul>
-            </div>
-            <div class="col-6 col-12-small">
-                <h4>Jiangsu Haimen High School &middot; Class of 2019</h4>
-                <p>Early interests in both scientific problem-solving and writing.</p>
-                <ul class="alt">
-                    <li><strong>Physics:</strong> Second Prize, Jiangsu Division, Chinese Physics Olympiad (2018). <a href="https://cpho.pku.edu.cn/info/1044/1168.htm" target="_blank" rel="noopener">Official results</a></li>
-                    <li><strong>Writing:</strong> Grand Prize, 17th &ldquo;Middle School Students and Society&rdquo; on-site essay competition (2018). <a href="http://www.jsshmzx.com/article/6943/144.html" target="_blank" rel="noopener">School report</a></li>
-                    <li><strong>Student leadership:</strong> <a href="http://jsshmzx.com/article/2689/1.html" target="_blank" rel="noopener">47th Student Council President</a> (2018); led the graduating class in its <a href="http://jsshmzx.com/article/19/1.html" target="_blank" rel="noopener">ceremonial pledge</a> (2019).</li>
-                </ul>
+        <!-- 2016–2019: High school (Right) -->
+        <div class="t-item right">
+            <div class="t-content" data-tilt data-spotlight>
+                <span class="t-date">2016 &ndash; 2019</span>
+                <div class="t-title">High School</div>
+                <div class="t-place">Jiangsu Haimen High School</div>
             </div>
         </div>
     </div>
