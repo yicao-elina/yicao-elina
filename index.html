@@ -61,20 +61,20 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
     <section class="portfolio" aria-label="Selected work">
       <div class="portfolio-grid">
 
+        <a class="tile" href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70706" target="_blank" rel="noopener" data-tilt>
+          <img class="tile-img" src="images/thumbs/wiley-ais-featured.png" alt="Figure from the study of process-specific reliability of machine-learned interatomic potentials" style="object-fit:contain; background:#fff;" />
+          <div class="tile-body">
+            <h3 class="tile-title">When Does a Foundation Model Help?</h3>
+            <p class="tile-sub">Wiley AIS &middot; Process-specific reliability of machine-learned interatomic potentials.</p>
+            <span class="tile-arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </a>
+
         <a class="tile" href="https://openreview.net/forum?id=K95Tt6fYud&amp;noteId=K95Tt6fYud" target="_blank" rel="noopener" data-tilt>
           <img class="tile-img" src="images/thumbs/dualx-teaser.png" alt="" />
           <div class="tile-body">
             <h3 class="tile-title">DUAL-X</h3>
             <p class="tile-sub">AAAI 2026 XAI4Science Spotlight &middot; A dual-level explainability framework for ML force fields.</p>
-            <span class="tile-arrow" aria-hidden="true">&rarr;</span>
-          </div>
-        </a>
-
-        <a class="tile" href="https://jhu-clsp.github.io/AutoMat/" target="_blank" rel="noopener" data-tilt>
-          <img class="tile-img" src="images/thumbs/automat-paper.png" alt="" />
-          <div class="tile-body">
-            <h3 class="tile-title">AutoMat</h3>
-            <p class="tile-sub">COLM 2026 &middot; Evaluating LLM agents on scientific reproducibility.</p>
             <span class="tile-arrow" aria-hidden="true">&rarr;</span>
           </div>
         </a>
@@ -117,7 +117,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
   </div>
 </section>
 
-<!-- News strip: one horizontally-scrolling row, every item the same fixed size -->
+<!-- Latest News card typography and spacing -->
 <style>
     #news {
         padding: 0 0 2em 0;
@@ -146,9 +146,8 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
     }
 
     .news-item {
-        flex: 0 0 260px;
-        width: 260px;
-        height: 210px;
+        min-width: 0;
+        min-height: 210px;
         box-sizing: border-box;
         background-color: #fcfcfc;
         border: 1px solid #efefef;
@@ -157,7 +156,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
         scroll-snap-align: start;
         display: flex;
         flex-direction: column;
-        overflow: hidden;
     }
 
     .news-date {
@@ -173,10 +171,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
         margin: 0 0 0.5em 0;
         color: #555;
         line-height: 1.3;
-        display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
     }
 
     .news-item p {
@@ -185,10 +179,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
         line-height: 1.4;
         margin: 0 0 0.5em 0;
         flex: 1;
-        display: -webkit-box;
-        -webkit-line-clamp: 3;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
     }
 
     .news-item a {
@@ -267,8 +257,8 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
   <div class="news-strip">
     <div class="news-item">
       <span class="news-date">Dec 2026</span>
-      <h4>Process-Specific Reliability of Machine-Learned Interatomic Potentials</h4>
-      <p>Published in Advanced Intelligent Systems. When does a foundation model help for a specific materials process?</p>
+      <h4>Published in Wiley AIS</h4>
+      <p>When does a foundation model help in materials simulation?</p>
       <div class="news-links">
         <a href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70706" target="_blank" rel="noopener">Wiley →</a>
         <a href="https://lnkd.in/p/giWdZQ7j" target="_blank" rel="noopener">LinkedIn</a>
@@ -276,20 +266,20 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
     </div>
     <div class="news-item">
       <span class="news-date">Oct 2026</span>
-      <h4>Named an Amazon AI PhD Fellow (2026–2027)</h4>
-      <p>Recognized at the AI2AI Festival (Oct 8) as part of the JHU + Amazon Initiative for Interactive AI.</p>
+      <h4>Amazon AI PhD Fellow</h4>
+      <p>2026–2027 fellowship through the JHU + Amazon AI2AI initiative.</p>
       <a href="https://ai2ai.engineering.jhu.edu/2026-2027-amazon-doctoral-fellows/" target="_blank" rel="noopener">View Fellows →</a>
     </div>
     <div class="news-item">
       <span class="news-date">Aug 2026</span>
-      <h4>Research Intern at Toyota Research Institute</h4>
-      <p>Joined the AMDD team in Los Altos (Aug 31 – Nov 24) to build an agentic AI workflow for closed-loop scientific discovery.</p>
+      <h4>Research internship at TRI</h4>
+      <p>Built an AI agent workflow for scientific discovery with the AMDD team.</p>
       <a href="index.html#three" class="scrolly">Read more ↓</a>
     </div>
     <div class="news-item">
       <span class="news-date">Jul 2026</span>
-      <h4>AutoMat accepted to COLM 2026</h4>
-      <p>Evaluating LLM agents on scientific reproducibility in computational materials science.</p>
+      <h4>AutoMat at COLM 2026</h4>
+      <p>Evaluating whether LLM agents can reproduce materials science results.</p>
       <div class="news-links">
         <a href="https://jhu-clsp.github.io/AutoMat/" target="_blank" rel="noopener">Website →</a>
         <a href="https://colmweb.org/" target="_blank" rel="noopener">COLM 2026</a>
@@ -297,8 +287,8 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
     </div>
     <div class="news-item">
       <span class="news-date">Jul 2026</span>
-      <h4>ARIA accepted to KDD 2026 (AI4Sciences Track)</h4>
-      <p>A causal-aware framework for rescuing LLM reasoning, grown out of the 2025 LLM Hackathon Visionary Award project.</p>
+      <h4>ARIA at KDD 2026</h4>
+      <p>Using causal reasoning to improve LLMs for materials discovery.</p>
       <div class="news-links">
         <a href="index.html#two" class="scrolly">Read more ↓</a>
         <a href="https://kdd2026.kdd.org/" target="_blank" rel="noopener">KDD 2026</a>
@@ -321,7 +311,7 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
     <!-- Process-specific MLIP reliability (Advanced Intelligent Systems, 2026) -->
     <article class="glass-card rw-card" data-tilt data-spotlight data-href="https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70706">
         <div class="rw-thumb">
-            <img src="images/thumbs/migration-probe.png" alt="MigrationBench: process-specific reliability of machine-learned interatomic potentials" onerror="this.style.display='none'" />
+            <img src="images/thumbs/wiley-ais-research.png" alt="Research figure from the Wiley study of process-specific reliability" onerror="this.style.display='none'" />
         </div>
         <div class="rw-body">
             <h3>When Does a Foundation Model Help? Process-Specific Reliability of Machine-Learned Interatomic Potentials</h3>
@@ -747,7 +737,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
     </style>
 
     <div class="timeline-container">
-        <!-- Fall 2026: TRI Intern (Left) -->
         <div class="t-item left">
             <div class="t-content" data-tilt data-spotlight>
                 <span class="t-date">Aug 2026 - Nov 2026</span>
@@ -756,7 +745,14 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             </div>
         </div>
 
-        <!-- Summer 2026: Qualcomm Intern (Left) -->
+        <div class="t-item right">
+            <div class="t-content" data-tilt data-spotlight>
+                <span class="t-date">Aug. 2026 - May 2028 (Expected)</span>
+                <div class="t-title">MS in Computer Science</div>
+                <div class="t-place">Johns Hopkins University</div>
+            </div>
+        </div>
+
         <div class="t-item left">
             <div class="t-content" data-tilt data-spotlight>
                 <span class="t-date">May 2026 - Aug 2026</span>
@@ -765,30 +761,6 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             </div>
         </div>
 
-        <!-- Present: MS (Right) & PhD (Right) -->
-        <div class="t-item right">
-            <div class="t-content" data-tilt data-spotlight>
-                <span class="t-date">Aug. 2026 - May 2028 (Expected)</span>
-                <div class="t-title">MS in Computer Science</div>
-                <div class="t-place">Johns Hopkins University</div>
-            </div>
-        </div>
-        <div class="t-item right">
-            <div class="t-content" data-tilt data-spotlight>
-                <span class="t-date">Aug. 2023 - May 2028 (Expected)</span>
-                <div class="t-title">PhD in ChemBE</div>
-                <div class="t-place">Johns Hopkins University</div>
-            </div>
-        </div>
-        <div class="t-item left">
-            <div class="t-content" data-tilt data-spotlight>
-                <span class="t-date">Nov 2023 - Present</span>
-                <div class="t-title">Graduate Researcher</div>
-                <div class="t-place">Clancy Lab, JHU</div>
-            </div>
-        </div>
-
-        <!-- Summer 2024: Viva (Left) -->
         <div class="t-item left">
             <div class="t-content" data-tilt data-spotlight>
                 <span class="t-date">Jun 2024 - Jul 2024</span>
@@ -797,32 +769,30 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             </div>
         </div>
 
-        <!-- 2023: BS Grad (Right) -->
-        <div class="t-item right">
+        <div class="t-item left">
             <div class="t-content" data-tilt data-spotlight>
-                <span class="t-date">Sept 2019 - Jul 2023</span>
-                <div class="t-title">B.S. Pharmaceutical Sci.</div>
-                <div class="t-place">Fudan University</div>
+                <span class="t-date">Nov 2023 - Present</span>
+                <div class="t-title">Graduate Researcher</div>
+                <div class="t-place">Clancy Lab, JHU</div>
             </div>
         </div>
 
-        <!-- 2022-2023: BI Intern (Left) & Fudan Research (Left) -->
-         <div class="t-item left">
+        <div class="t-item right">
+            <div class="t-content" data-tilt data-spotlight>
+                <span class="t-date">Aug. 2023 - May 2028 (Expected)</span>
+                <div class="t-title">PhD in ChemBE</div>
+                <div class="t-place">Johns Hopkins University</div>
+            </div>
+        </div>
+
+        <div class="t-item left">
             <div class="t-content" data-tilt data-spotlight>
                 <span class="t-date">Dec 2022 - Feb 2023</span>
                 <div class="t-title">Quality Culture Intern</div>
                 <div class="t-place">Boehringer Ingelheim</div>
             </div>
         </div>
-        <div class="t-item left">
-            <div class="t-content" data-tilt data-spotlight>
-                <span class="t-date">Feb 2022 - Jun 2023</span>
-                <div class="t-title">Undergrad Researcher</div>
-                <div class="t-place">ISTBI, Fudan University</div>
-            </div>
-        </div>
 
-        <!-- Summer 2022: Westlake Research (Left) -->
         <div class="t-item left">
             <div class="t-content" data-tilt data-spotlight>
                 <span class="t-date">Jul 2022 - Aug 2022</span>
@@ -831,7 +801,14 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             </div>
         </div>
 
-        <!-- 2021: Berkeley (Right) -->
+        <div class="t-item left">
+            <div class="t-content" data-tilt data-spotlight>
+                <span class="t-date">Feb 2022 - Jun 2023</span>
+                <div class="t-title">Undergrad Researcher</div>
+                <div class="t-place">ISTBI, Fudan University</div>
+            </div>
+        </div>
+
         <div class="t-item right">
             <div class="t-content" data-tilt data-spotlight>
                 <span class="t-date">Aug 2021 - Dec 2021</span>
@@ -840,7 +817,14 @@ Free for personal and commercial use under the CCA 3.0 license (html5up.net/lice
             </div>
         </div>
 
-        <!-- 2016–2019: High school (Right) -->
+        <div class="t-item right">
+            <div class="t-content" data-tilt data-spotlight>
+                <span class="t-date">Sept 2019 - Jul 2023</span>
+                <div class="t-title">B.S. Pharmaceutical Sci.</div>
+                <div class="t-place">Fudan University</div>
+            </div>
+        </div>
+
         <div class="t-item right">
             <div class="t-content" data-tilt data-spotlight>
                 <span class="t-date">2016 &ndash; 2019</span>
